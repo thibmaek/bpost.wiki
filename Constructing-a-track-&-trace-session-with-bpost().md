@@ -31,7 +31,8 @@ import bpost, { getStatus, sourcePostalPoint, packageWeight } from 'bpost';
 const ID = `323267009691651472`;
 bpost(ID);
 
-// all three below will error with `cannot read … of undefined` because they don't share the ID passed to the above function
+// all three below will error with `cannot read … of undefined`
+// because they don't share the ID passed to the above function
 getStatus();
 sourcePostalPoint();
 packageWeight();
