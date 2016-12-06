@@ -21,7 +21,7 @@ droppedOffBySender(`323267009691651472`).then(res => res);
   "date": "2016-11-09",
   "irregularity": false,
   "key": "received.domestic-corner",
-  "location": Object {
+  "location": {
     "en": "PP PRESS SHOP WAASLAND",
     "fr": "PP PRESS SHOP WAASLAND",
     "nl": "PP PRESS SHOP WAASLAND",
